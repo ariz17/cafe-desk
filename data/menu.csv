@@ -1,0 +1,14 @@
+id,type,name,price,prep_minutes,flag
+1,FOOD,Burger,160.00,10,false
+2,FOOD,Pizza,290.00,15,false
+3,FOOD,French Fries,110.00,8,true
+4,FOOD,Chicken Wings,240.00,14,false
+5,FOOD,Biryani,320.00,20,false
+6,FOOD,Butter Paneer,280.00,18,true
+7,FOOD,Aloo Paratha,140.00,12,true
+8,FOOD,Idli,100.00,10,true
+9,FOOD,Samosa,70.00,10,true
+10,BEVERAGE,Coffee,85.00,5,false
+11,BEVERAGE,Lemonade,60.00,4,true
+12,BEVERAGE,Lassi,80.00,4,true
+13,BEVERAGE,Icecream,90.00,3,true
